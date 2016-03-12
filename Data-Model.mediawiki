@@ -1,10 +1,10 @@
 Primitives
 
-Attributes:
-*Start the recipe
-*Continue
-*Go Back
-*List ingredients
+*Attributes:
+**Start the recipe
+**Continue
+**Go Back
+**List ingredients
 
 * Recipes have
 ** Items have
