@@ -2,6 +2,36 @@
 
 === Primitives (Nouns) ===
 
+* Recipes have
+** Items have
+*** [String] Names
+*** Quantities have
+**** [Number] Numeric
+**** [String] Measure-word/description
+** Steps
+*** [Number] Num (cardinal/order)
+*** [String] Title
+*** [String] Text-body
+** Metadata have
+*** [String] recipe title
+*** [String] recipe subtitle
+*** [String] recipe overview
+*** [Number] # of servings
+*** [Number] Calories
+*** [Number] Total cooking time, in min
+
+=== Actions (Verbs) ===
+
+* Start the recipe
+*# -> List ingredients
+*# -> Read step 1
+* Continue
+* Repeat
+* Go Back
+* List ingredients
+
+=== Example (Javascript/JSON) ===
+
 <source lang="javascript">
 var recipe = {
 	metdata: 
@@ -44,31 +74,3 @@ var recipe = {
 	]
 }
 </source>
-
-* Recipes have
-** Items have
-*** [String] Names
-*** Quantities have
-**** [Number] Numeric
-**** [String] Measure-word/description
-** Steps
-*** [Number] Num (cardinal/order)
-*** [String] Title
-*** [String] Text-body
-** Metadata have
-*** [String] recipe title
-*** [String] recipe subtitle
-*** [String] recipe overview
-*** [Number] # of servings
-*** [Number] Calories
-*** [Number] Total cooking time, in min
-
-=== Actions (Verbs) ===
-
-* Start the recipe
-*# -> List ingredients
-*# -> Read step 1
-* Continue
-* Repeat
-* Go Back
-* List ingredients
