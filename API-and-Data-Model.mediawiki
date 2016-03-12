@@ -1,6 +1,6 @@
-= API and Data Model Overview =
+== API and Data Model Overview ==
 
-== Primitives (Nouns) ==
+=== Primitives (Nouns) ===
 
 * Recipes have
 ** Items have
@@ -20,7 +20,7 @@
 *** [Number] Calories
 *** [Number] Total cooking time, in min
 
-== Actions (Verbs) ==
+=== Actions (Verbs) ===
 
 * Start the recipe
 *# -> List ingredients
