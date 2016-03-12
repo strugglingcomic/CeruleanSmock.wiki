@@ -2,6 +2,47 @@
 
 === Primitives (Nouns) ===
 
+var recipe = {
+	metdata: 
+	{
+		title: "Title",
+		subtitle: "Subtitle",
+		overview: "Overview",
+		servings: 1,
+		calories: 5000,
+		cookTime: 60, // in minutes
+	},
+
+	ingredients: 
+	[
+		{
+			name: "Ingredient1 Name",
+			number: 5,
+			measurement: "cup"
+		},
+		{
+			name: "Ingredient2 Name",
+			number: 15,
+			measurement: "tablespoon"
+		}
+	],
+
+	steps: 
+	[
+		{
+			order: 1,
+			title: "Title of Step",
+			text: "Text of Step"
+
+		},
+		{
+			order: 2,
+			title: "Title of Step2",
+			text: "Text of Step2"
+		}
+	]
+}
+
 * Recipes have
 ** Items have
 *** [String] Names
