@@ -34,7 +34,7 @@
 
 <source lang="javascript">
 var recipe = {
-	metdata: 
+	metadata: 
 	{
 		title: "Title",
 		subtitle: "Subtitle",
