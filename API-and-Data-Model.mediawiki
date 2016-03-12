@@ -2,6 +2,7 @@
 
 === Primitives (Nouns) ===
 
+<source lang="javascript">
 var recipe = {
 	metdata: 
 	{
@@ -42,6 +43,7 @@ var recipe = {
 		}
 	]
 }
+</source>
 
 * Recipes have
 ** Items have
