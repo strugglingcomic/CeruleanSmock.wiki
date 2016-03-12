@@ -2,9 +2,18 @@ Primitives
 
 * Recipes have
 ** Items have
-*** Names
+*** [String] Names
 *** Quantities have
 **** [Number] Numeric
 **** [String] Measure-word/description
 ** Steps
+*** [Number] Num (cardinal/order)
+*** [String] Title
 *** [String] Text-body
+** Metadata have
+*** [String] recipe title
+*** [String] recipe subtitle
+*** [String] recipe overview
+*** [Number] # of servings
+*** [Number] Calories
+*** [Number] Total cooking time, in min
