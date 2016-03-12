@@ -1,10 +1,4 @@
-Primitives
-
-*Attributes:
-**Start the recipe
-**Continue
-**Go Back
-**List ingredients
+Primitives (Nouns)
 
 * Recipes have
 ** Items have
@@ -23,3 +17,13 @@ Primitives
 *** [Number] # of servings
 *** [Number] Calories
 *** [Number] Total cooking time, in min
+
+Actions (Verbs)
+
+* Start the recipe
+*# -> List ingredients
+*# -> Read step 1
+* Continue
+* Repeat
+* Go Back
+* List ingredients
