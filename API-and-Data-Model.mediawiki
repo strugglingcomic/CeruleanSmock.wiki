@@ -32,232 +32,82 @@
 
 === Example (Javascript/JSON) ===
 
-<source lang="javascript">
-[{
-  "ingredients": [{
-    "dimension": "Cup",
-    "name": "French Green Lentils",
-    "number": "1"
-  }, {
-    "dimension": "Cloves",
-    "name": "Garlic",
-    "number": "4"
-  }, {
-    "dimension": "Bunch",
-    "name": "Asparagus",
-    "number": "1"
-  }, {
-    "dimension": "count",
-    "name": " Fennel Bulb",
-    "number": "1"
-  }, {
-    "dimension": "count",
-    "name": "Lemon",
-    "number": "1"
-  }, {
-    "dimension": "count",
-    "name": "Yellow Onion",
-    "number": "1"
-  }, {
-    "dimension": "Bunch",
-    "name": "Chives",
-    "number": "1"
-  }, {
-    "dimension": "Tablespoons",
-    "name": "Tomato Paste",
-    "number": "2"
-  }, {
-    "dimension": "Cup",
-    "name": "Mayonnaise",
-    "number": "0.25"
-  }, {
-    "dimension": "Cup",
-    "name": "Rice Flour",
-    "number": "0.25"
-  }, {
-    "dimension": "",
-    "name": " Teaspoons Lentil Minestra Spice Blend (Ground Coriander, Sweet Paprika and Garlic Powder)",
-    "number": "2"
-  }],
-  "steps": [{
-    "text": "Wash and dry the fresh produce. Cut off and discard any fennel stems; small dice the bulb. Peel and small dice the onion. Peel and mince the garlic; using the flat side of your knife, smash until it resembles a paste (or use a zester). Quarter and deseed the lemon. Snap off and discard the tough, woody ends of the asparagus. Cut off and reserve the top 3 inches of each asparagus stalk; thinly slice the remaining stalks crosswise. Cut the chives into 0.5-inch pieces.",
-    "order": 1,
-    "title": "Prepare the ingredients:"
-  }, {
-    "text": "In a large pot, heat 2 teaspoons of olive oil on medium-high until hot. Add the fennel, onion, spice blend and 3/4 of the garlic paste; season with salt and pepper. Cook, stirring occasionally, 3 to 5 minutes, or until softened and fragrant. Add the tomato paste and cook, stirring frequently, 2 to 3 minutes, or until dark red and fragrant.",
-    "order": 2,
-    "title": "Start the minestra:"
-  }, {
-    "text": "Add the lentils and 4 cups of water to the pot; season with salt and pepper. Heat to boiling on high. Reduce the heat to medium-high; simmer, stirring occasionally, 24 to 26 minutes, or until thickened and the lentils are tender. Stir in the sliced asparagus and the juice of the remaining lemon wedges. Remove from heat; season with salt and pepper to taste. Let stand for 2 minutes.",
-    "order": 3,
-    "title": "Finish the minestra:"
-  }, {
-    "text": "While the lentils simmer, in a bowl, combine the mayonnaise, remaining garlic paste and the juice of 2 lemon wedges; season with salt and pepper to taste.",
-    "order": 4,
-    "title": "Make the aioli:"
-  }, {
-    "text": "While the lentils continue to simmer, in a large bowl, whisk together the rice flour and 5 tablespoons of water to create a thin batter; season with salt and pepper. In a medium pan (nonstick, if you have one), heat a thin layer of oil on medium-high until hot. Working in batches, coat the asparagus tops in the batter (letting any excess drip off). Once the oil is hot enough that a drop of batter sizzles immediately when added to the pan, carefully add the coated asparagus. Cook, flipping halfway through, 3 to 5 minutes, or until golden and crispy. Transfer to a paper towel-lined plate; immediately season with salt and pepper.",
-    "order": 5,
-    "title": "Make the asparagus tempura:"
-  }, {
-    "text": "Divide the finished minestra between 2 bowls. Top with the asparagus tempura. Garnish with the chives. Serve with the aioli on the side. Enjoy!",
-    "order": 6,
-    "title": "Plate your dish:"
-  }],
-  "metadata": {
-    "subtitle": "with Asparagus Tempura and Lemon Aioli",
-    "title": "Lentil and Fennel Minestra ",
-    "overview": "A classic vegetable soup (and minestrone's culinary ancestor), minestra is delicious, rustic Italian fare. In this recipe, we're making the dish with French green lentils, stewed with anise-like fennel and warm spices. For an exciting, seasonal addition, we're tempura-frying springtime asparagus (coating the stalks in rice flour batter and lightly frying them on the stove) as a crunchy, flavorful garnish.",
-    "calories": 700,
-    "cookTime": 45,
-    "servings": 2
-  }
-}, {
-  "ingredients": [{
-    "dimension": "Cup",
-    "name": "French Green Lentils",
-    "number": "1"
-  }, {
-    "dimension": "Cloves",
-    "name": "Garlic",
-    "number": "4"
-  }, {
-    "dimension": "Bunch",
-    "name": "Asparagus",
-    "number": "1"
-  }, {
-    "dimension": "",
-    "name": " Fennel Bulb",
-    "number": "1"
-  }, {
-    "dimension": "",
-    "name": "Lemon",
-    "number": "1"
-  }, {
-    "dimension": "",
-    "name": "Yellow Onion",
-    "number": "1"
-  }, {
-    "dimension": "Bunch",
-    "name": "Chives",
-    "number": "1"
-  }, {
-    "dimension": "Tablespoons",
-    "name": "Tomato Paste",
-    "number": "2"
-  }, {
-    "dimension": "Cup",
-    "name": "Mayonnaise",
-    "number": "0.25"
-  }, {
-    "dimension": "Cup",
-    "name": "Rice Flour",
-    "number": "0.25"
-  }, {
-    "dimension": "Teaspoons",
-    "name": "Lentil Minestra Spice Blend (Ground Coriander, Sweet Paprika and Garlic Powder)",
-    "number": "2"
-  }, {
-    "dimension": "Count",
-    "name": "Farm Eggs",
-    "number": "2"
-  }, {
-    "dimension": "Count",
-    "name": "Pie Crust",
-    "number": "2"
-  }, {
-    "dimension": "Cloves",
-    "name": "Garlic",
-    "number": "3"
-  }, {
-    "dimension": "Ounces",
-    "name": "Pea Shoots",
-    "number": "10.5"
-  }, {
-    "dimension": "Count",
-    "name": "Lemon",
-    "number": "1"
-  }, {
-    "dimension": "Count",
-    "name": "Shallot",
-    "number": "1"
-  }, {
-    "dimension": "Pound",
-    "name": "English Peas",
-    "number": "0.5"
-  }, {
-    "dimension": "Bunch",
-    "name": "Swiss Chard",
-    "number": "0.5"
-  }, {
-    "dimension": "Cup",
-    "name": "Sour Cream",
-    "number": "0.5"
-  }, {
-    "dimension": "Cup",
-    "name": "Crumbled Goat Cheese",
-    "number": "0.25"
-  }, {
-    "dimension": "Cup",
-    "name": "Shaved Parmesan Cheese",
-    "number": "0.25"
-  }],
-  "steps": [{
-    "text": "Wash and dry the fresh produce. Cut off and discard any fennel stems; small dice the bulb. Peel and small dice the onion. Peel and mince the garlic; using the flat side of your knife, smash until it resembles a paste (or use a zester). Quarter and deseed the lemon. Snap off and discard the tough, woody ends of the asparagus. Cut off and reserve the top 3 inches of each asparagus stalk; thinly slice the remaining stalks crosswise. Cut the chives into 0.5-inch pieces.",
-    "order": 1,
-    "title": "Prepare the ingredients:"
-  }, {
-    "text": "In a large pot, heat 2 teaspoons of olive oil on medium-high until hot. Add the fennel, onion, spice blend and 3/4 of the garlic paste; season with salt and pepper. Cook, stirring occasionally, 3 to 5 minutes, or until softened and fragrant. Add the tomato paste and cook, stirring frequently, 2 to 3 minutes, or until dark red and fragrant.",
-    "order": 2,
-    "title": "Start the minestra:"
-  }, {
-    "text": "Add the lentils and 4 cups of water to the pot; season with salt and pepper. Heat to boiling on high. Reduce the heat to medium-high; simmer, stirring occasionally, 24 to 26 minutes, or until thickened and the lentils are tender. Stir in the sliced asparagus and the juice of the remaining lemon wedges. Remove from heat; season with salt and pepper to taste. Let stand for 2 minutes.",
-    "order": 3,
-    "title": "Finish the minestra:"
-  }, {
-    "text": "While the lentils simmer, in a bowl, combine the mayonnaise, remaining garlic paste and the juice of 2 lemon wedges; season with salt and pepper to taste.",
-    "order": 4,
-    "title": "Make the aioli:"
-  }, {
-    "text": "While the lentils continue to simmer, in a large bowl, whisk together the rice flour and 5 tablespoons of water to create a thin batter; season with salt and pepper. In a medium pan (nonstick, if you have one), heat a thin layer of oil on medium-high until hot. Working in batches, coat the asparagus tops in the batter (letting any excess drip off). Once the oil is hot enough that a drop of batter sizzles immediately when added to the pan, carefully add the coated asparagus. Cook, flipping halfway through, 3 to 5 minutes, or until golden and crispy. Transfer to a paper towel-lined plate; immediately season with salt and pepper.",
-    "order": 5,
-    "title": "Make the asparagus tempura:"
-  }, {
-    "text": "Divide the finished minestra between 2 bowls. Top with the asparagus tempura. Garnish with the chives. Serve with the aioli on the side. Enjoy!",
-    "order": 6,
-    "title": "Plate your dish:"
-  }, {
-    "text": "Preheat the oven to 425 degrees Fahrenheit. Wash and dry the fresh produce. Heat a small pot of salted water to boiling on high. Shell the peas. Peel and mince the garlic. Separate the chard leaves and stems; roughly chop the leaves and thinly slice the stems, keeping them separate. Quarter and deseed the lemon. Peel and mince the shallot to get 2 tablespoons of minced shallot (you may have extra); place in a bowl with the juice of all 4 lemon wedges.",
-    "order": 1,
-    "title": "Prepare the ingredients:"
-  }, {
-    "text": "Add the peas to the pot of boiling water and cook 2 to 4 minutes, or until bright green and tender. Drain thoroughly and rinse under cold water to stop the cooking process; transfer to a bowl. Rinse and wipe out the pot.",
-    "order": 2,
-    "title": "Blanch the peas: "
-  }, {
-    "text": "In the pot used to cook the peas, heat 2 teaspoons of olive oil on medium-high until hot. Add the garlic and chard stems; season with salt and pepper. Cook, stirring occasionally, 1 to 2 minutes, or until lightly browned and fragrant. Add the chard leaves; season with salt and pepper. Cook, stirring occasionally, 2 to 3 minutes, or until the chard leaves have wilted. Remove from heat.",
-    "order": 3,
-    "title": "Cook the chard:"
-  }, {
-    "text": "While the chard cooks, season the shallot-lemon juice mixture with salt and pepper to taste. Slowly whisk in 2 tablespoons of olive oil until well combined. Set aside. Crack the eggs into a large bowl; season with salt and pepper and beat until smooth. Add the sour cream and 2 tablespoons of water; whisk until smooth. Add the blanched peas and cooked chard; season with salt and pepper and whisk until thoroughly combined.",
-    "order": 4,
-    "title": "Make the vinaigrette and filling:"
-  }, {
-    "text": "Place the pie crusts on a sheet pan, leaving them in their tins. Divide the filling between the crusts (you may have extra filling) and top with the goat cheese; season with salt and pepper. Bake 18 to 20 minutes, or until the crusts have browned and the filling is cooked through and slightly crispy on top. Remove from the oven and let stand for at least 5 minutes before serving.",
-    "order": 5,
-    "title": "Assemble and bake the quiches: "
-  }, {
-    "text": "Just before serving, in a large bowl, combine the pea shoots and Parmesan cheese; season with salt and pepper. Add enough of the vinaigrette to coat the salad (you may have extra); toss to combine and season with salt and pepper to taste. Serve the baked quiches with the salad on the side. Enjoy!",
-    "order": 6,
-    "title": "Make the salad and serve your dish:"
-  }],
-  "metadata": {
-    "subtitle": "with Pea Shoot and Shaved Parmesan Salad",
-    "title": "English Pea and Goat Cheese Quiches",
-    "overview": "There's nothing more emblematic of spring than sweet, fresh peas. This gourmet recipe uses the crop in two ways: we're baking peas (alongside chard) into our light, creamy quiches, which we're pairing with a quick salad of pea shoots. This delectable, seasonal ingredient - the leaves and tendrils of the pea plant - needs only a splash of lemon vinaigrette to shine. But for extra flavor, we're also adding sharp, shaved Parmesan.",
-    "calories": 700,
-    "cookTime": 45,
-    "servings": 2
-  }
-}]
+<source lang="json">
+{
+	"metadata": {
+		"title": "Spring Bucatini Pasta",
+		"subtitle": "with Pea Tips, Asparagus and Mint",
+		"overview": "This dish is full of delicate, fresh flavor, thanks to spring vegetables like asparagus and pea tips. And not only are both these vegetables delicious, but they're also incredibly easy to cook. Quickly sauteing the asparagus with garlic brings out its subtle earthiness and gorgeous color. And adding the pea tips when the dish is almost done preserves their flavor and wilts them just enough. In this dish, we're loving the simplicity of spring.",
+		"servings": 2,
+		"calories": 680,
+		"cookTime": 35
+	},
+	"ingredients": [{
+		"name": "Bucatini Pasta",
+		"quantity": 8.0,
+		"dimension": "Ounces"
+	}, {
+		"name": "Garlic",
+		"quantity": 3.0,
+		"dimension": "Cloves"
+	}, {
+		"name": "Asparagus",
+		"quantity": 1.0,
+		"dimension": "Bunch"
+	}, {
+		"name": "Lemon",
+		"quantity": 1.0,
+		"dimension": "Count"
+	}, {
+		"name": "Pea Tips",
+		"quantity": 1.0,
+		"dimension": "Ounce"
+	}, {
+		"name": "Mint",
+		"quantity": 1.0,
+		"dimension": "Bunch"
+	}, {
+		"name": "Butter",
+		"quantity": 2.0,
+		"dimension": "Tablespoons"
+	}, {
+		"name": "Breadcrumbs",
+		"quantity": 0.25,
+		"dimension": "Cup"
+	}, {
+		"name": "Grated Pecorino Cheese",
+		"quantity": 0.25,
+		"dimension": "Cup"
+	}, {
+		"name": "Crushed Red Pepper Flakes",
+		"quantity": 0.25,
+		"dimension": "Teaspoon"
+	}],
+	"steps": [{
+		"index": 1,
+		"title": "Prepare the ingredients",
+		"text": "Wash and dry the fresh produce. Heat a large pot of salted water to boiling on high. Snap off and discard the woody ends of the asparagus; thinly slice the asparagus on an angle. Peel and thinly slice the garlic. Using a peeler, remove the yellow rind of the lemon, avoiding the white pith; mince the rind to get 2 teaspoons of zest (or use a zester).  Quarter and deseed the lemon. Pick the mint leaves off the stems; discard the stems."
+	}, {
+		"index": 2,
+		"title": "Cook the pasta",
+		"text": "Add the pasta to the pot of boiling water. Cook 10 to 12 minutes, or until just shy of al dente (still slightly firm to the bite). Reserving 1/2 cup of the pasta cooking water, thoroughly drain the pasta. Set aside."
+	}, {
+		"index": 3,
+		"title": "Toast the breadcrumbs",
+		"text": "In a large pan, heat 2 teaspoons of olive oil on medium-high until hot. Add the breadcrumbs. Cook, stirring occasionally, 2 to 3 minutes, or until golden brown; season with salt and pepper. Transfer to a paper towel-lined plate. Wipe out the pan."
+	}, {
+		"index": 4,
+		"title": "Cook the asparagus",
+		"text": "In the same pan used to toast the breadcrumbs, heat 2 teaspoons of olive oil on medium-high until hot. Add the asparagus and garlic; season with salt and pepper. Cook, stirring occasionally, 2 to 3 minutes, or until softened and fragrant."
+	}, {
+		"index": 5,
+		"title": "Finish the pasta",
+		"text": "To the pan of asparagus, add the butter, lemon zest, pea tips, cooked pasta, half the pecorino cheese, half the reserved pasta cooking water, the juice of all 4 lemon wedges and as much of the red pepper flakes as you’d like, depending on how spicy you’d like the dish to be. Cook, stirring frequently, 2 to 3 minutes, or until thoroughly combined. Season with salt and pepper to taste. (If the sauce seems dry, slowly add the remaining pasta cooking water until you achieve your desired consistency.) Remove from heat."
+	}, {
+		"index": 6,
+		"title": "Plate your dish",
+		"text": "Divide the finished pasta between 2 bowls. Top with the toasted breadcrumbs and remaining pecorino cheese. Garnish with the mint (tearing the leaves just before adding). Enjoy!"
+	}],
+	"id": 0
+}
 </source>
