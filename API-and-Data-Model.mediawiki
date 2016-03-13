@@ -3,22 +3,21 @@
 === Primitives (Nouns) ===
 
 * Recipes have
-** Items have
-*** [String] Names
-*** Quantities have
-**** [Number] Numeric
-**** [String] Measure-word/description
+** Ingredients have
+*** [String] name
+*** [double] quantity
+*** [String] dimension
 ** Steps
-*** [Number] Num (cardinal/order)
-*** [String] Title
-*** [String] Text-body
+*** [int] index
+*** [String] title
+*** [String] text
 ** Metadata have
-*** [String] recipe title
-*** [String] recipe subtitle
-*** [String] recipe overview
-*** [Number] # of servings
-*** [Number] Calories
-*** [Number] Total cooking time, in min
+*** [String] title
+*** [String] subtitle
+*** [String] overview
+*** [int] servings
+*** [int] calories
+*** [int] cookTime (in min)
 
 === Actions (Verbs) ===
 
